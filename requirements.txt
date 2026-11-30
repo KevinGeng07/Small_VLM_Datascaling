@@ -1,0 +1,9 @@
+# Main training / evaluation dependencies.
+# Install PyTorch first, following https://pytorch.org for your CUDA version.
+torch>=2.4
+# Qwen3-VL needs transformers 4.57 or newer.
+transformers>=4.57
+peft>=0.17
+pillow
+numpy
+matplotlib
