@@ -1,4 +1,0 @@
-# Only needed by prepare_data.py, to read AndroidControl's TFRecord files.
-# Nothing else in the repo uses TensorFlow, so you can install this in a
-# separate environment if you prefer.
-tensorflow-cpu

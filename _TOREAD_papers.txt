@@ -1,0 +1,22 @@
+References
+All links checked on 2026-11-27.
+DONE    Kaplan et al. Scaling Laws for Neural Language Models. 2020. arXiv:2001.08361
+DONE    Marafioti et al. SmolVLM: Redefining small and efficient multimodal models. 2025. arxiv:2504.05299
+IN-PROGRESS    Li et al. On the Effects of Data Scale on UI Control Agents. 2024. arxiv:2406.03679
+
+
+2.  Hernandez et al. Scaling Laws for Transfer. 2021. arXiv:2102.01293
+3.  Zhang et al. When Scaling Meets LLM Finetuning. ICLR 2024. arXiv:2402.17193
+4.  Li et al. On the Effects of Data Scale on UI Control Agents (AndroidControl). NeurIPS 2024 D&B. arXiv:2406.03679
+5.  Trabucco et al. Effective Data Augmentation With Diffusion Models. ICLR 2024. arXiv:2302.07944
+6.  He et al. Is Synthetic Data from Generative Models Ready for Image Recognition? ICLR 2023. arXiv:2210.07574
+7.  Shumailov et al. AI Models Collapse When Trained on Recursively Generated Data. Nature 631, 2024. doi:10.1038/s41586-024-07566-y
+8.  Gerstgrasser et al. Is Model Collapse Inevitable? ICML 2024. arXiv:2404.01413
+9.  Madaan et al. Self-Refine: Iterative Refinement with Self-Feedback. NeurIPS 2023. arXiv:2303.17651
+10.  Huang et al. Large Language Models Cannot Self-Correct Reasoning Yet. ICLR 2024. arXiv:2310.01798
+11.  Snell et al. Scaling LLM Test-Time Compute Optimally Can Be More Effective than Scaling Parameters for Reasoning. ICLR 2025. arXiv:2408.03314
+12.  Liao et al. Can Large Vision-Language Models Correct Semantic Grounding Errors By Themselves? arXiv:2404.06510
+13.  He et al. Self-Correction is More than Refinement: A Learning Framework for Visual and Language Reasoning Tasks. Findings of ACL 2025. arXiv:2410.04055
+14.  Models: Qwen3-VL arXiv:2511.21631; Qwen2.5-VL arXiv:2502.13923; InternVL3 arXiv:2504.10479; SmolVLM arXiv:2504.05299; PaliGemma 2 arXiv:2412.03555; Phi-4-Mini/Multimodal arXiv:2503.01743.
+    1.  Small GUI agents: ShowUI arXiv:2411.17465; AppVLM arXiv:2502.06395.
+15.  Datasets: Android in the Wild arXiv:2307.10088; SeeClick/ScreenSpot arXiv:2401.10935; Mind2Web arXiv:2306.06070; DriveLM arXiv:2312.14150; Open X-Embodiment arXiv:2310.08864; OpenVLA arXiv:2406.09246.

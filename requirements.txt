@@ -1,9 +1,8 @@
-# Main training / evaluation dependencies.
-# Install PyTorch first, following https://pytorch.org for your CUDA version.
+# Install PyTorch for your CUDA version first (https://pytorch.org).
 torch>=2.4
-# Qwen3-VL needs transformers 4.57 or newer.
-transformers>=4.57
+transformers>=4.57   # Qwen3-VL support
 peft>=0.17
 pillow
 numpy
 matplotlib
+tensorflow-cpu       # only for `prepare` (reads AndroidControl TFRecords)
